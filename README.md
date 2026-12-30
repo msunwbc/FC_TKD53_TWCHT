@@ -3,9 +3,8 @@
 # 任天堂紅白機 東海道五十三次<br>
 # 2026 中文＆無敵版<br>
 中文版IPS：<br>
-Toukaidou53_TWCHT.ips<br>
-無敵版IPS：<br>
-Toukaidou53_MUTEKI_TWCHT.ips<br>
+Toukaidou53_TWCHT_20261230_v1.ips<br>
+
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-19 120133" src="https://github.com/user-attachments/assets/329853a7-efa7-4258-b8b1-cd059b205a5d" />
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-19 120216" src="https://github.com/user-attachments/assets/559ed0ea-9b02-4dc6-a417-f7e23e7d042d" />
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-19 120227" src="https://github.com/user-attachments/assets/311c865a-8223-495a-9cf0-44d8d7dcc217" />
